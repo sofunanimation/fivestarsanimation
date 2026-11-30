@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Five Stars Animation — Feel The Difference</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-textured">
+
+<div class="grain"></div>
+
+<!-- ========== NAVIGATION ========== -->
+<header class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-[#0c0c1a]/70 border-b border-white/5" id="mainNav">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10 py-3 flex items-center justify-between">
+        <!-- LOGO + COMPANY NAME -->
+    <a href="#" class="flex items-center gap-4 group">
+      <img src="images/logo.png" alt="Five Stars So Fun Animation" class="logo-img">
+      <div>
+        <div class="font-display text-2xl lg:text-3xl leading-none tracking-wider group-hover:text-[var(--accent)] transition-colors">FIVE STARS</div>
+        <div class="font-display text-lg lg:text-xl text-[var(--yellow)] tracking-[0.15em] mt-1">SO FUN ANIMATION </div>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9">
+      <a href="#gallery" class="nav-link" data-i18n="nav_gallery">Gallery</a>
+      <a href="#hotels" class="nav-link" data-i18n="nav_hotels">Hotels</a>
+      <a href="#testimonials" class="nav-link" data-i18n="nav_feedback">Feedback</a>
+      <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <!-- Language Switcher -->
+      <div class="relative" id="langSwitcher">
+        <button class="flex items-center gap-2 px-3 py-1.5 border border-white/15 hover:border-[var(--yellow)] bg-black/30 backdrop-blur-sm transition-colors" id="langBtn">
+          <i class="fas fa-globe text-[var(--yellow)] text-xs"></i>
+          <span class="font-mono text-[10px] tracking-[0.15em] uppercase" id="langLabel">EN</span>
+          <i class="fas fa-chevron-down text-[8px] text-[var(--muted)]"></i>
+        </button>
+        <div class="lang-dropdown" id="langDropdown">
+          <button class="lang-option active" data-lang="en"><span>🇬🇧</span> English</button>
+          <button class="lang-option" data-lang="ru"><span>🇷🇺</span> Русский</button>
+          <button class="lang-option" data-lang="it"><span>🇮🇹</span> Italiano</button>
+          <button class="lang-option" data-lang="de"><span>🇩🇪</span> Deutsch</button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button class="lg:hidden flex flex-col gap-1.5 p-2" id="mobileToggle">
+        <span class="w-6 h-[2px] bg-white transition-all origin-center" id="mobLine1"></span>
+        <span class="w-6 h-[2px] bg-white transition-all" id="mobLine2"></span>
+        <span class="w-4 h-[2px] bg-white transition-all origin-center" id="mobLine3"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <nav class="flex flex-col items-center gap-6 py-10">
+      <img src="images/logo.png" alt="Five Stars So Fun Animation" class="logo-img mb-6">
+      <a href="#gallery" class="nav-link text-lg" data-i18n="nav_gallery">Gallery</a>
+      <a href="#hotels" class="nav-link text-lg" data-i18n="nav_hotels">Hotels</a>
+      <a href="#testimonials" class="nav-link text-lg" data-i18n="nav_feedback">Feedback</a>
+      <a href="#contact" class="nav-link text-lg" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="relative h-screen min-h-[700px] w-full overflow-hidden" id="hero">
+  <div class="absolute inset-0" id="reelContainer">
+    <div class="reel-frame active"><img src="images/hero/hero1.jpg"></div>
+    <div class="reel-frame"><img src="https://picsum.photos/seed/fsa-hero2/1920/1080.jpg" alt="Hero 2"></div>
+    <div class="reel-frame"><img src="https://picsum.photos/seed/fsa-hero3/1920/1080.jpg" alt="Hero 3"></div>
+    <div class="reel-frame"><img src="https://picsum.photos/seed/fsa-hero4/1920/1080.jpg" alt="Hero 4"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-color-wash"></div>
+  <div class="scan-line"></div>
+
+  <div class="relative z-10 h-full max-w-[1600px] mx-auto px-5 lg:px-10 flex flex-col justify-end pb-24 pt-32">
+    <div class="reveal in-view max-w-5xl">
+      <div class="section-marker mb-5">
+        <span data-i18n="hero_tag">EST. 2001 · SHARM EL SHEIKH</span>
+      </div>
+      <h1 class="font-display text-[13vw] md:text-[9vw] lg:text-[7.5vw] leading-[0.85] mb-7">
+        <span class="headline-line"><span data-i18n="hero_line1">FIVE STARS</span></span>
+        <span class="headline-line"><span class="text-stroke" data-i18n="hero_line2">ANIMATION.</span></span>
+        <span class="headline-line"><span data-i18n="hero_line3_pre">FEEL THE </span><span class="text-[var(--accent)]" data-i18n="hero_line3_acc">DIFFERENCE.</span></span>
+      </h1>
+      <p class="max-w-xl text-[var(--fg-dim)] text-base md:text-lg leading-relaxed font-body" data-i18n="hero_desc">
+        Since 2001, we've brought unforgettable entertainment to the finest resorts in Sharm El Sheikh. Hundreds of animators, thousands of smiles, one mission — making every guest's holiday extraordinary.
+      </p>
+    </div>
+    <div class="mt-10 flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
+      <div class="flex items-center gap-4">
+        <div class="flex -space-x-3">
+          <img src="https://picsum.photos/seed/anim1/120/120.jpg" class="w-11 h-11 rounded-full border-2 border-[var(--bg)] object-cover img-noir" alt="">
+          <img src="https://picsum.photos/seed/anim2/120/120.jpg" class="w-11 h-11 rounded-full border-2 border-[var(--bg)] object-cover img-noir" alt="">
+          <img src="https://picsum.photos/seed/anim3/120/120.jpg" class="w-11 h-11 rounded-full border-2 border-[var(--bg)] object-cover img-noir" alt="">
+          <img src="https://picsum.photos/seed/anim4/120/120.jpg" class="w-11 h-11 rounded-full border-2 border-[var(--bg)] object-cover img-noir" alt="">
+          <div class="w-11 h-11 rounded-full border-2 border-[var(--bg)] bg-[var(--blue)] flex items-center justify-center font-display text-sm text-white">+11</div>
+        </div>
+        <div>
+          <div class="font-mono text-[9px] tracking-[0.2em] text-[var(--muted)] uppercase" data-i18n="hero_staff_label">Hotel Partners</div>
+          <div class="font-heading text-sm text-[var(--fg)] tracking-wider" data-i18n="hero_staff_count">11 partner hotels</div>
+        </div>
+      </div>
+      <div class="flex items-center gap-5 max-w-sm w-full lg:w-auto">
+        <div class="font-mono text-[10px] text-[var(--muted)] tracking-[0.2em]"><span id="chapterNum">01</span> / 04</div>
+        <div class="flex-1 progress-bar"><div class="progress-bar-fill" id="reelProgress"></div></div>
+        <div class="font-mono text-[10px] text-[var(--yellow)] tracking-[0.2em]" data-i18n="hero_reel_label">SHARM REEL</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 right-0 border-t border-white/5 bg-black/50 backdrop-blur-sm py-3 overflow-hidden z-10">
+    <div class="marquee-track font-display text-sm tracking-[0.25em] text-[var(--silver-dim)]">
+      <span class="px-8" data-i18n="mq_1">FIVE STAR EXPERIENCE</span><span class="text-[var(--yellow)]">/</span>
+      <span class="px-8" data-i18n="mq_2">UNFORGETTABLE MOMENTS</span><span class="text-[var(--accent)]">/</span>
+      <span class="px-8" data-i18n="mq_3">BEST ANIMATION TEAM</span><span class="text-[var(--light-blue)]">/</span>
+      <span class="px-8" data-i18n="mq_4">SHARM EL SHEIKH</span><span class="text-[var(--yellow)]">/</span>
+      <span class="px-8" data-i18n="mq_5">SMILES EVERY DAY</span><span class="text-[var(--accent)]">/</span>
+      <span class="px-8" data-i18n="mq_6">FEEL THE DIFFERENCE</span><span class="text-[var(--light-blue)]">/</span>
+      <span class="px-8" data-i18n="mq_1">FIVE STAR EXPERIENCE</span><span class="text-[var(--yellow)]">/</span>
+      <span class="px-8" data-i18n="mq_2">UNFORGETTABLE MOMENTS</span><span class="text-[var(--accent)]">/</span>
+      <span class="px-8" data-i18n="mq_3">BEST ANIMATION TEAM</span><span class="text-[var(--light-blue)]">/</span>
+      <span class="px-8" data-i18n="mq_4">SHARM EL SHEIKH</span><span class="text-[var(--yellow)]">/</span>
+      <span class="px-8" data-i18n="mq_5">SMILES EVERY DAY</span><span class="text-[var(--accent)]">/</span>
+      <span class="px-8" data-i18n="mq_6">FEEL THE DIFFERENCE</span><span class="text-[var(--light-blue)]">/</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="border-y border-[var(--border)] bg-stats section-glow-top section-glow-bottom relative overflow-hidden">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10 py-14 lg:py-18">
+    <div class="reveal-stagger grid grid-cols-2 lg:grid-cols-4 gap-y-10 gap-x-6">
+      <div class="border-l-2 border-[var(--blue)] pl-6">
+        <div class="font-display text-5xl md:text-6xl text-[var(--accent)] number-display" data-count="23">0</div>
+        <div class="font-mono text-[10px] text-[var(--muted)] tracking-[0.2em] uppercase mt-2" data-i18n="stat_1_label">Years of experience</div>
+      </div>
+      <div class="border-l-2 border-[var(--yellow)] pl-6">
+        <div class="font-display text-5xl md:text-6xl text-[var(--yellow)] number-display" data-count="11">0</div>
+        <div class="font-mono text-[10px] text-[var(--muted)] tracking-[0.2em] uppercase mt-2" data-i18n="stat_2_label">Partner hotels</div>
+      </div>
+      <div class="border-l-2 border-[var(--light-blue)] pl-6">
+        <div class="font-display text-5xl md:text-6xl text-[var(--light-blue)] number-display" data-count="500">0</div>
+        <div class="font-mono text-[10px] text-[var(--muted)] tracking-[0.2em] uppercase mt-2" data-i18n="stat_3_label">Animators employed</div>
+      </div>
+      <div class="border-l-2 border-[var(--accent)] pl-6">
+        <div class="font-display text-5xl md:text-6xl text-[var(--accent)] number-display" data-count="100">0</div>
+        <div class="font-mono text-[10px] text-[var(--muted)] tracking-[0.2em] uppercase mt-2" data-i18n="stat_4_label">Thousands of happy guests</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALLERY ========== -->
+<section class="relative py-24 lg:py-32 bg-gallery" id="gallery">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10">
+    <div class="reveal grid lg:grid-cols-12 gap-8 mb-14">
+      <div class="lg:col-span-6">
+        <div class="section-marker mb-5"><span data-i18n="gallery_tag">02 — Gallery</span></div>
+        <h2 class="font-display text-5xl md:text-6xl lg:text-7xl leading-[0.9]">
+          <span data-i18n="gallery_title_1">Our work.</span><br>
+          <span class="text-stroke" data-i18n="gallery_title_2">Their smiles.</span>
+        </h2>
+      </div>
+      <div class="lg:col-span-5 lg:col-start-8 flex flex-col justify-end">
+        <p class="text-[var(--fg-dim)] text-base leading-relaxed mb-5" data-i18n="gallery_desc">
+          From beach Olympics to evening shows, from kids' clubs to aqua aerobics — every moment we create is designed to leave a lasting impression.
+        </p>
+        <div class="flex flex-wrap gap-2" id="galleryFilters">
+          <button class="goal-pill active" data-filter="all" data-i18n="filter_all">All</button>
+          <button class="goal-pill" data-filter="beach" data-i18n="filter_beach">Beach</button>
+          <button class="goal-pill" data-filter="pool" data-i18n="filter_pool">Pool</button>
+          <button class="goal-pill" data-filter="kids" data-i18n="filter_kids">Kids</button>
+          <button class="goal-pill" data-filter="evening" data-i18n="filter_evening">Evening</button>
+          <button class="goal-pill" data-filter="sports" data-i18n="filter_sports">Sports</button>
+        </div>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-5" id="galleryGrid">
+      <div class="gallery-item reveal" data-category="beach"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g01/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g1_t">Beach Olympics</h4><p data-i18n="g1_d">Fun competition by the sea</p></div></div></div>
+      <div class="gallery-item reveal" data-category="beach"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g02/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g2_t">Beach Volleyball</h4><p data-i18n="g2_d">Action on the sand</p></div></div></div>
+      <div class="gallery-item reveal" data-category="beach"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g03/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g3_t">Sand Castle Contest</h4><p data-i18n="g3_d">Creative beach fun</p></div></div></div>
+      <div class="gallery-item reveal" data-category="beach"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g04/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g4_t">Sunset Yoga</h4><p data-i18n="g4_d">Relaxing evening session</p></div></div></div>
+      <div class="gallery-item reveal" data-category="pool"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g05/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g5_t">Pool Games</h4><p data-i18n="g5_d">Exciting water activities</p></div></div></div>
+      <div class="gallery-item reveal" data-category="pool"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g06/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g6_t">Water Polo</h4><p data-i18n="g6_d">Team water sport</p></div></div></div>
+      <div class="gallery-item reveal" data-category="pool"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g07/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g7_t">Aqua Aerobics</h4><p data-i18n="g7_d">Fitness in the pool</p></div></div></div>
+      <div class="gallery-item reveal" data-category="pool"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g08/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g8_t">Pool Party</h4><p data-i18n="g8_d">Music and fun</p></div></div></div>
+      <div class="gallery-item reveal" data-category="kids"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g09/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g9_t">Kids Club</h4><p data-i18n="g9_d">Fun for little ones</p></div></div></div>
+      <div class="gallery-item reveal" data-category="kids"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g10/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g10_t">Mini Disco</h4><p data-i18n="g10_d">Dance party for kids</p></div></div></div>
+      <div class="gallery-item reveal" data-category="kids"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g11/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g11_t">Face Painting</h4><p data-i18n="g11_d">Creative transformations</p></div></div></div>
+      <div class="gallery-item reveal" data-category="kids"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g12/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g12_t">Treasure Hunt</h4><p data-i18n="g12_d">Adventure time</p></div></div></div>
+      <div class="gallery-item reveal" data-category="evening"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g13/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g13_t">Evening Show</h4><p data-i18n="g13_d">Spectacular performances</p></div></div></div>
+      <div class="gallery-item reveal" data-category="evening"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g14/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g14_t">Circus Night</h4><p data-i18n="g14_d">Acrobats and magic</p></div></div></div>
+      <div class="gallery-item reveal" data-category="evening"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g15/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g15_t">Live Music</h4><p data-i18n="g15_d">Sounds of the night</p></div></div></div>
+      <div class="gallery-item reveal" data-category="evening"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g16/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g16_t">Theme Party</h4><p data-i18n="g16_d">Costume celebrations</p></div></div></div>
+      <div class="gallery-item reveal" data-category="sports"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g17/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g17_t">Stretching Class</h4><p data-i18n="g17_d">Morning flexibility</p></div></div></div>
+      <div class="gallery-item reveal" data-category="sports"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g18/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g18_t">Darts Tournament</h4><p data-i18n="g18_d">Precision challenge</p></div></div></div>
+      <div class="gallery-item reveal" data-category="sports"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g19/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g19_t">Boccia Game</h4><p data-i18n="g19_d">Relaxing precision</p></div></div></div>
+      <div class="gallery-item reveal" data-category="sports"><div class="gallery-card-inner"><img src="https://picsum.photos/seed/fsa-g20/600/450.jpg" alt="" loading="lazy"><div class="gallery-overlay"><h4 data-i18n="g20_t">Step Aerobics</h4><p data-i18n="g20_d">Energetic workout</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HOTELS ========== -->
+<section class="relative py-24 lg:py-32 border-t border-[var(--border)] bg-hotels section-glow-top" id="hotels">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10">
+    <div class="reveal grid lg:grid-cols-12 gap-8 mb-14">
+      <div class="lg:col-span-7">
+        <div class="section-marker mb-5"><span data-i18n="hotels_tag">03 — Hotel Partners</span></div>
+        <h2 class="font-display text-5xl md:text-6xl lg:text-7xl leading-[0.9]">
+          <span data-i18n="hotels_title_1">The finest</span><br>
+          <span class="text-[var(--yellow)]" data-i18n="hotels_title_2">resorts</span>
+          <span class="text-stroke-orange" data-i18n="hotels_title_3"> trust us.</span>
+        </h2>
+      </div>
+      <div class="lg:col-span-4 lg:col-start-9 flex flex-col justify-end">
+        <p class="text-[var(--fg-dim)] text-base leading-relaxed" data-i18n="hotels_desc">
+          11 top hotels in Sharm El Sheikh cooperate with us. We bring the energy, they bring the setting — together we create magic.
+        </p>
+      </div>
+    </div>
+    <div class="reveal-stagger grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-5">
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-safir/400/250.jpg" alt="Safir" loading="lazy"><div class="hotel-card-num">/ 01</div></div><div class="hotel-card-body"><h3 data-i18n="h1_name">Safir Sharm Waterfalls</h3><p data-i18n="h1_desc">Waterfront resort with stunning views</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-cleopatra-lux/400/250.jpg" alt="Cleopatra Luxury" loading="lazy"><div class="hotel-card-num">/ 02</div></div><div class="hotel-card-body"><h3 data-i18n="h2_name">Cleopatra Luxury</h3><p data-i18n="h2_desc">5-star luxury experience</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-cleopatra-adult/400/250.jpg" alt="Cleopatra Adult Only" loading="lazy"><div class="hotel-card-num">/ 03</div></div><div class="hotel-card-body"><h3 data-i18n="h3_name">Cleopatra Adult Only</h3><p data-i18n="h3_desc">Adults-only premium retreat</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-grand-plaza/400/250.jpg" alt="Sharm Grand Plaza" loading="lazy"><div class="hotel-card-num">/ 04</div></div><div class="hotel-card-body"><h3 data-i18n="h4_name">Sharm Grand Plaza</h3><p data-i18n="h4_desc">Grand resort with panoramic views</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-sharm-club/400/250.jpg" alt="Sharm Club" loading="lazy"><div class="hotel-card-num">/ 05</div></div><div class="hotel-card-body"><h3 data-i18n="h5_name">Sharm Club Resort</h3><p data-i18n="h5_desc">Vibrant club atmosphere</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-sheraton/400/250.jpg" alt="Sheraton" loading="lazy"><div class="hotel-card-num">/ 06</div></div><div class="hotel-card-body"><h3 data-i18n="h6_name">Sheraton Sharm El Sheikh</h3><p data-i18n="h6_desc">World-class hospitality</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-coral-ww/400/250.jpg" alt="Coral Sea Water World" loading="lazy"><div class="hotel-card-num">/ 07</div></div><div class="hotel-card-body"><h3 data-i18n="h7_name">Coral Sea Water World</h3><p data-i18n="h7_desc">Aquatic adventure paradise</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-coral-hr/400/250.jpg" alt="Coral Sea Holiday Resort" loading="lazy"><div class="hotel-card-num">/ 08</div></div><div class="hotel-card-body"><h3 data-i18n="h8_name">Coral Sea Holiday Resort</h3><p data-i18n="h8_desc">Family holiday destination</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-coral-aq/400/250.jpg" alt="Coral Sea Aqua Club" loading="lazy"><div class="hotel-card-num">/ 09</div></div><div class="hotel-card-body"><h3 data-i18n="h9_name">Coral Sea Aqua Club</h3><p data-i18n="h9_desc">All-inclusive water fun</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-barcelo/400/250.jpg" alt="Barceló Tiran" loading="lazy"><div class="hotel-card-num">/ 10</div></div><div class="hotel-card-body"><h3 data-i18n="h10_name">Barceló Tiran</h3><p data-i18n="h10_desc">Mediterranean-style resort</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+      <article class="hotel-card"><div class="hotel-card-img"><img src="https://picsum.photos/seed/fsa-savoy/400/250.jpg" alt="Savoy Sharm" loading="lazy"><div class="hotel-card-num">/ 11</div></div><div class="hotel-card-body"><h3 data-i18n="h11_name">Savoy Sharm</h3><p data-i18n="h11_desc">Elegant beachfront luxury</p><a href="#" class="hotel-card-link"><span data-i18n="hotel_visit">Visit</span> <i class="fas fa-arrow-right text-[7px]"></i></a></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="relative py-24 lg:py-32 bg-testimonials section-glow-top" id="testimonials">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10">
+    <div class="reveal grid lg:grid-cols-12 gap-8 mb-16">
+      <div class="lg:col-span-7">
+        <div class="section-marker mb-5"><span data-i18n="test_tag">04 — Team Voices</span></div>
+        <h2 class="font-display text-5xl md:text-6xl lg:text-7xl leading-[0.9]">
+          <span data-i18n="test_title_1">Our team.</span><br>
+          <span class="text-[var(--yellow)]" data-i18n="test_title_2">Their stories.</span>
+        </h2>
+      </div>
+    </div>
+    <div class="reveal-stagger grid md:grid-cols-2 gap-6">
+
+      <!-- 1 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test1_text">"I have been working in Five Stars Animation for 10 months. I decided to work as an animator to change the situation and rest psychologically. Everyday new acquaintances, every day a holiday."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-katy/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test1_name">Katyushka Kurlovich</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test1_role">Sport Animator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test2_text">"You can pull up or even learn English to become a real trainer — aqua aerobics, yoga, stretching — everything is for you. Shows, parties — the biggest plus is you are at sea, sun, beauty."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-nat/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test2_name">Natalia Andreevna</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test2_role">Sport Animator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test3_text">"Working as an animator changed my life. I came for one season and stayed for three years. The energy of the guests, the team spirit, the Red Sea every day — it's not a job, it's a lifestyle."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-marco/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test3_name">Marco Bellini</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test3_role">Entertainment Coordinator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test4_text">"The kids' club is my favorite part. Seeing children laugh and parents relax — that's the real reward. Five Stars gave me the training and confidence to lead activities I never thought I could."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-sophie/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test4_name">Sophie Laurent</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test4_role">Kids Club Animator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 5 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test5_text">"As a fitness instructor, I was worried about working abroad. But the team is like a family — they support you from day one. Now I teach aqua aerobics, stretching, and darts to guests from all over the world."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-ahmed/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test5_name">Ahmed Hassan</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test5_role">Fitness Instructor</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 6 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test6_text">"Evening shows are where the magic happens. I went from being shy on stage to leading performances for 500 guests. The applause, the smiles — there's nothing like it. This job transforms you."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-olga/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test6_name">Olga Petrovna</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test6_role">Evening Show Performer</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 7 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test7_text">"Beach Olympics, water polo, volleyball — I organize it all. The best part? When guests who barely know each other become a team in minutes. That's the power of animation."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-carlos/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test7_name">Carlos Rivera</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test7_role">Beach Activities Leader</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 8 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test8_text">"I was a student looking for a summer job and found a career. The professionalism at Five Stars is incredible — they train you, challenge you, and celebrate your growth. I'm proud to be part of this team."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-emma/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test8_name">Emma Schmidt</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test8_role">Aqua Aerobics Trainer</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 9 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test9_text">"After five seasons with Five Stars, I can say this company genuinely cares about its people. Good salary, comfortable accommodation, and a team that becomes your second family. I recommend it to everyone."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-dmitri/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test9_name">Dmitri Volkov</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test9_role">Chief Animator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 10 -->
+      <article class="info-card p-7 relative overflow-hidden">
+        <div class="absolute top-[-20px] left-5 font-display text-[120px] text-[var(--yellow)]/[0.06] leading-none">"</div>
+        <div class="relative z-10">
+          <div class="flex items-center gap-1 mb-4"><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i><i class="fas fa-star text-[var(--yellow)] text-xs"></i></div>
+          <p class="text-[var(--fg-dim)] text-sm leading-relaxed italic mb-6" data-i18n="test10_text">"Every single day is different — that's what I love most. One day you're hosting a mini disco, the next you're on stage in a costume show. Five Stars Animation makes every moment unforgettable for guests and animators alike."</p>
+          <div class="flex items-center gap-4 pt-5 border-t border-[var(--border-light)]">
+            <img src="https://picsum.photos/seed/test-lisa/80/80.jpg" class="w-12 h-12 rounded-full object-cover img-noir" alt="">
+            <div>
+              <h4 class="font-heading text-base tracking-wider" data-i18n="test10_name">Lisa Moreau</h4>
+              <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em] uppercase" data-i18n="test10_role">Guest Relations Animator</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+<!-- ========== CONTACT ========== -->
+<section class="relative py-24 lg:py-32 border-t border-[var(--border)] bg-contact section-glow-top" id="contact">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10">
+    <div class="reveal mb-14">
+      <div class="section-marker mb-5"><span data-i18n="contact_tag">05 — Get In Touch</span></div>
+      <h2 class="font-display text-5xl md:text-6xl lg:text-7xl leading-[0.9]">
+        <span data-i18n="contact_title_1">Ready to</span><br>
+        <span class="text-[var(--accent)]" data-i18n="contact_title_2">join us?</span>
+      </h2>
+    </div>
+    <div class="reveal-stagger grid lg:grid-cols-5 gap-6">
+      <!-- COLORED MAP (no grayscale filter) -->
+      <div class="lg:col-span-3 rounded-sm overflow-hidden border border-[var(--border)] h-[400px] lg:h-auto">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d225532.3407737077!2d34.21249203574022!3d27.96503722153595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14533bca3624d2e3%3A0xdd987e9c1945fd9c!2sSharm+El-Sheikh!5e0!3m2!1sen!2seg!4v1560896312318!5m2!1sen!2seg" width="100%" height="100%" frameborder="0" style="border:0" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="lg:col-span-2 booking-frame p-7 lg:p-8 flex flex-col justify-between">
+        <div>
+          <h3 class="font-display text-3xl mb-6" data-i18n="contact_info_title">Contact Information</h3>
+          <div class="space-y-5">
+            <div class="flex items-start gap-4"><i class="fas fa-location-dot text-[var(--accent)] mt-1"></i><div><div class="font-mono text-[9px] text-[var(--muted)] tracking-[0.2em] uppercase mb-1" data-i18n="contact_address_label">Address</div><p class="text-[var(--fg-dim)] text-sm" data-i18n="contact_address">Egypt, Sharm El Sheikh, Hilton Waterfalls</p></div></div>
+            <div class="flex items-start gap-4"><i class="fab fa-whatsapp text-[var(--accent)] mt-1"></i><div><div class="font-mono text-[9px] text-[var(--muted)] tracking-[0.2em] uppercase mb-1" data-i18n="contact_whatsapp_label">WhatsApp (International)</div><a href="tel:+380667456165" class="text-[var(--fg-dim)] text-sm hover:text-[var(--accent)] transition-colors">+380 66 745 6165</a></div></div>
+            <div class="flex items-start gap-4"><i class="fas fa-phone text-[var(--yellow)] mt-1"></i><div><div class="font-mono text-[9px] text-[var(--muted)] tracking-[0.2em] uppercase mb-1" data-i18n="contact_phone_label">Phone (Egypt)</div><a href="tel:+201113806666" class="text-[var(--fg-dim)] text-sm hover:text-[var(--yellow)] transition-colors">+20 111 380 6666</a></div></div>
+            <div class="flex items-start gap-4"><i class="fas fa-envelope text-[var(--yellow)] mt-1"></i><div><div class="font-mono text-[9px] text-[var(--muted)] tracking-[0.2em] uppercase mb-1">Email</div><a href="mailto:info@fivestarsanimation.com" class="text-[var(--fg-dim)] text-sm hover:text-[var(--yellow)] transition-colors">info@fivestarsanimation.com</a></div></div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 mt-8 pt-6 border-t border-[var(--border-light)]">
+          <a href="https://www.facebook.com/fivestarsanimation" target="_blank" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/fivestarsanimation/" target="_blank" class="social-btn"><i class="fab fa-instagram"></i></a>
+          <a href="https://vk.com/fivestarsanimation" target="_blank" class="social-btn"><i class="fab fa-vk"></i></a>
+          <a href="https://www.linkedin.com/company/fivestarsanimation" target="_blank" class="social-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="mailto:info@fivestarsanimation.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="border-t border-[var(--border)] bg-footer py-10">
+  <div class="max-w-[1600px] mx-auto px-5 lg:px-10">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+           <a href="#" class="flex items-center gap-3">
+        <img src="images/logo.png" alt="Five Stars So Fun Animation" class="logo-img-footer">
+        <div>
+          <div class="font-display text-xl leading-none tracking-wider">FIVE STARS</div>
+          <div class="font-display text-base text-[var(--yellow)] tracking-[0.15em] mt-0.5">SO FUN ANIMATION </div>
+        </div>
+      </a>
+      <p class="font-mono text-[10px] text-[var(--muted)] tracking-[0.15em]" data-i18n="footer_text">© 2024 Five Stars Animation. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose"><i class="fas fa-times"></i></button>
+  <button class="lightbox-prev" id="lightboxPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="lightbox-next" id="lightboxNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="lightbox-content"><img id="lightboxImg" src="" alt=""><div class="lightbox-caption" id="lightboxCaption"></div></div>
+</div>
+<button class="scroll-top" id="scrollTop"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"><span id="toastMsg"></span></div>
+
+<script src="js/main.js"></script>
+<script src="lang/en.js"></script>
+</body>
+</html>
